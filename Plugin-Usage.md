@@ -1,11 +1,11 @@
 
 # Steps to use Dunner GoCD Plugin
 
+*Pre-requisites: Install Docker and Dunner in Go Agent machine.*
+
 **Step 1:** Setup GoCD server and agent. 
 
 **Step 2:** Setup Go pipeline for your git repository. 
-
-*Pre-requisites: Install Docker and Dunner in Go Agent machine.*
 
 **Step 3:** Download Dunner GoCD plugin Jar from Github releases: https://github.com/leopardslab/dunner-gocd-plugin/releases
 
